@@ -1,0 +1,9 @@
+pandas
+matplotlib
+pydantic
+python-dotenv
+langchain-core
+langchain-openai
+requests
+playwright
+jupyter
